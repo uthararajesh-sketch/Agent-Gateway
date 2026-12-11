@@ -1,0 +1,41 @@
+[
+  {
+    "agent_id": "service-bot",
+    "owner": "priya.warrior@ayka.com",
+    "purpose": "Answers customer support requests and captures customer data and sends to the sales team in case of potential customer ",
+    "permissions": {
+      "helpdesk": ["read","reply"],
+      "crm": ["create_lead"]
+    },
+    "risk_tier": "high",
+    "certified_on": "2026-10-26",
+    "status": "active"
+  },
+  
+  {
+    "agent_id": "meeting-scheduler-bot",
+    "owner": "karthik.aryn@ayka.com",
+    "purpose": "Read meeting transcript and share MoMs and also scheule meetings if it is one of the action items",
+    "permissions": {
+      "meeting_transcripts": ["read"],
+      "email": ["send"],
+      "calendar":["schedule"]
+    },
+    "risk_tier": "high",
+    "certified_on": "2025-12-25",
+    "status": "active"
+  },
+  {
+    "agent_id": "sales-bot",
+    "owner": "harry.styles@ayka.com",
+    "purpose": "Create tickets for employees based on the informnation they provide and help with the entire process until approval",
+    "permissions": {
+      "jira": ["read","write","comment"]
+    },
+    "risk_tier": "medium",
+    "certified_on": "2026-07-02",
+    "status": "active"
+  }
+
+
+]
