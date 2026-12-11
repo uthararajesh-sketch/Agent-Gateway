@@ -1,0 +1,60 @@
+[
+  {
+    "user_id": "emp_543",
+    "email": "anita.k@ayka.com",
+    "title": "Customer Support Executive",
+    "type": "employee",
+    "status": "active",
+    "entitlements": {
+      "helpdesk": ["read", "reply"],
+      "crm": ["create_lead"]
+    },
+    "delegates_to": ["service-bot"]
+  },
+  {
+    "user_id": "emp_876",
+    "email": "rahul.m@ayka.com",
+    "title": "Junior Support Associate",
+    "type": "employee",
+    "status": "active",
+    "entitlements": {
+      "helpdesk": ["read", "reply"]
+    },
+    "delegates_to": ["service-bot"]
+  },
+  {
+    "user_id": "emp_432",
+    "email": "deepa.s@ayka.com",
+    "title": "Project Manager",
+    "type": "employee",
+    "status": "active",
+    "entitlements": {
+      "meeting_transcripts": ["read"],
+      "email": ["send"],
+      "calendar": ["schedule"]
+    },
+    "delegates_to": ["meeting-scheduler-bot"]
+  },
+  {
+    "user_id": "emp_757",
+    "email": "arun.v@ayka.com",
+    "title": "Software Engineer",
+    "type": "employee",
+    "status": "terminated",
+    "entitlements": {
+      "jira": ["create", "read", "comment"]
+    },
+    "delegates_to": ["ticket-bot"]
+  },
+  {
+    "user_id": "cust_01",
+    "email": "customer.c104@example.com",
+    "title": "Customer",
+    "type": "customer",
+    "status": "active",
+    "entitlements": {
+      "helpdesk": ["read"]
+    },
+    "delegates_to": ["service-bot"]
+  }
+]
