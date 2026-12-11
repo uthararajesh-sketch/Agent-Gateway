@@ -1,7 +1,7 @@
 [
   {
     "agent_id": "service-bot",
-    "owner": "priya.warrior@ayka,com",
+    "owner": "priya.warrior@ayka.com",
     "purpose": "Answers customer support requests and captures customer data and sends to the sales team in case of potential customer ",
     "permissions": {
       "helpdesk": ["read","reply"],
