@@ -25,7 +25,6 @@
     "certified_on": "2025-12-25",
     "status": "active"
   },
-  [
   {
     "agent_id": "sales-bot",
     "owner": "harry.styles@ayka.com",
@@ -37,6 +36,6 @@
     "certified_on": "2026-07-02",
     "status": "active"
   }
-]
+
 
 ]
