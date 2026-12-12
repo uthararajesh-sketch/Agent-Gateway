@@ -1,7 +1,7 @@
 [
   {
     "user_id": "emp_543",
-    "email": "anita.k@ayka.com",
+    "email": "priya.warrior@ayka.com",
     "title": "Customer Support Executive",
     "type": "employee",
     "status": "active",
@@ -24,7 +24,7 @@
   },
   {
     "user_id": "emp_432",
-    "email": "deepa.s@ayka.com",
+    "email": "karthik.a@ayka.com",
     "title": "Project Manager",
     "type": "employee",
     "status": "active",
@@ -37,7 +37,7 @@
   },
   {
     "user_id": "emp_757",
-    "email": "arun.v@ayka.com",
+    "email": "harry.styles@ayka.com",
     "title": "Software Engineer",
     "type": "employee",
     "status": "terminated",
