@@ -8,9 +8,13 @@ VALID_STATUSES = ["active", "terminated"]
 
 
 def load_users(path="config/users.json"):
+
+
     """Load users and reject records that are incomplete or invalid."""
     with open(path, encoding="utf-8") as file:
         users = json.load(file)
+
+
 
     valid = {}
     rejected = []
@@ -52,6 +56,25 @@ def check_delegations(users, agents):
 
     return issues
 
+def check_owners(users,agents):
+    #Ensuring the owner tied to the agent is an active employee of the company
+    issues=[]
+
+    users_by_email = {}
+    for user in users.values():
+        users_by_email[user["email"]]=user
+
+    for agent_id,agent in agents.items():
+        owner = users_by_email.get(agent["owner"])
+
+        if owner is None:
+            issues.append(f"{agent_id}: owner {agent['owner']} is not in the user directory")
+        elif owner["status"] != "active":
+            issues.append(f"{agent_id}: owner {agent['owner']} is {owner['status']} (orphaned agent)")
+        elif owner["type"] != "employee":
+            issues.append(f"{agent_id}: owner {agent['owner']} is not an employee")
+    
+    return issues
 
 if __name__ == "__main__":
     agents, _, _ = load_registry()
@@ -67,4 +90,8 @@ if __name__ == "__main__":
 
     print("Delegation issues:")
     for issue in check_delegations(users, agents):
+        print(" -", issue)
+
+    print("Owner issues:")
+    for issue in check_owners(users, agents):
         print(" -", issue)
