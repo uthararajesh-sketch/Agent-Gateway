@@ -5,7 +5,8 @@
     "purpose": "Answers customer support requests and captures customer data and sends to the sales team in case of potential customer ",
     "permissions": {
       "helpdesk": ["read","reply"],
-      "crm": ["create_lead"]
+      "crm": ["create_lead"],
+      "payments": ["refund"]
     },
     "risk_tier": "high",
     "certified_on": "2026-10-26",

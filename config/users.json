@@ -7,7 +7,21 @@
     "status": "active",
     "entitlements": {
       "helpdesk": ["read", "reply"],
-      "crm": ["create_lead"]
+      "crm": ["create_lead"],
+      "payments": ["refund"]
+    },
+    "delegates_to": ["service-bot"]
+  },
+    {
+    "user_id": "emp_601",
+    "email": "anita.k@ayka.com",
+    "title": "Customer Support Executive",
+    "type": "employee",
+    "status": "active",
+    "entitlements": {
+      "helpdesk": ["read", "reply"],
+      "crm": ["create_lead"],
+      "payments": ["refund"]
     },
     "delegates_to": ["service-bot"]
   },
